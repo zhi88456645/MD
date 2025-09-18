@@ -1,0 +1,16 @@
+# HTTP API Guide
+
+If this project exposes HTTP endpoints, document them here.
+
+## Template
+- Method & Path: GET /v1/items
+- Description: ...
+- Query Params: ...
+- Request Body: ...
+- Responses:
+  - 200: ...
+  - 4xx/5xx: ...
+- Curl example:
+```bash
+curl -sS http://localhost:3000/v1/items
+```
